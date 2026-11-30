@@ -1,6 +1,6 @@
 <div align="center">
 
-<sub>🇫🇷 &nbsp; UN PROJET DE SIMULATION INDÉPENDANT</sub>
+<sub>🇫🇷 &nbsp; INDIE GAME DEVELOPER · ARMAHAN</sub>
 
 # W O R L D &nbsp; : &nbsp; T R A N S P O R T
 
@@ -108,7 +108,7 @@ Les premières captures d'écran seront ajoutées ici, directement prises en jeu
 
 ## Le voyage ne fait que commencer.
 
-World : Transport est un projet indépendant en développement. Les fonctionnalités, performances et plateformes disponibles évolueront au fil des versions.
+World : Transport est un projet indépendant que je développe en tant qu'indie game developer. Les fonctionnalités, performances et plateformes disponibles évolueront au fil des versions.
 
 <div align="center">
 
@@ -118,6 +118,6 @@ World : Transport est un projet indépendant en développement. Les fonctionnali
 
 **WORLD : TRANSPORT**
 
-<sub>Un projet de Prymitif &nbsp;·&nbsp; Développement indépendant</sub>
+<sub>Un projet d'Armahan &nbsp;·&nbsp; Indie Game Developer</sub>
 
 </div>
